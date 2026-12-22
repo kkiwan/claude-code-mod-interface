@@ -1,0 +1,6 @@
+{
+  "name": "hello-tabs",
+  "version": "0.1.0",
+  "description": "탭 두 개와 카운터가 있는 패널을 엽니다.",
+  "author": { "name": "Kim,KiWan" }
+}
